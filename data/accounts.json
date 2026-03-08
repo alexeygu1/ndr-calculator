@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-03-08T02:47:25.052744Z",
+  "generatedAt": "2026-03-08T16:00:07.457991Z",
   "totalAccounts": 49,
   "dataQualitySummary": {
-    "full": 45,
-    "board": 4,
+    "full": 49,
+    "board": 0,
     "vendorOnly": 0
   },
   "accounts": [
@@ -880,6 +880,78 @@
       "owner": "Sharon Porter"
     },
     {
+      "name": "American College of Veterinary Internal Medicine",
+      "abbrev": "ACVIM",
+      "aliases": [
+        "ACVIM",
+        "veterinary internal medicine"
+      ],
+      "vendor": "YM Careers / Community Brands",
+      "vendorClass": "ym",
+      "board": {
+        "organic": 546,
+        "backfill": 0,
+        "total": 546
+      },
+      "pricing": {
+        "avg": 400,
+        "source": "jobs.acvim.org"
+      },
+      "tam": {
+        "indeedJobs": 1069,
+        "indeedEmployers": 542,
+        "boardEmployers": 21,
+        "missingEmployers": 527,
+        "missingJobs": 731,
+        "gapRevenue": 292400,
+        "capture50": 146200,
+        "topMissing": [
+          {
+            "name": "BluePearl Vet, LLC",
+            "jobs": 24
+          },
+          {
+            "name": "Rarebreed Veterinary Partners",
+            "jobs": 22
+          },
+          {
+            "name": "VCA Animal Hospitals",
+            "jobs": 15
+          },
+          {
+            "name": "PetVet Care Centers",
+            "jobs": 15
+          },
+          {
+            "name": "MedVet",
+            "jobs": 13
+          },
+          {
+            "name": "VSC",
+            "jobs": 8
+          },
+          {
+            "name": "Veterinary Emergency Group (VEG)",
+            "jobs": 6
+          },
+          {
+            "name": "Veritas Veterinary Partners",
+            "jobs": 5
+          },
+          {
+            "name": "CareVet Health",
+            "jobs": 4
+          },
+          {
+            "name": "Veterinary Surgery Specialists",
+            "jobs": 4
+          }
+        ]
+      },
+      "dataQuality": "full",
+      "owner": "Brandon Schmidt"
+    },
+    {
       "name": "American Dental Association",
       "abbrev": "ADA",
       "aliases": [
@@ -1028,6 +1100,81 @@
       "owner": "Sharon Porter"
     },
     {
+      "name": "American Geophysical Union",
+      "abbrev": "AGU",
+      "aliases": [
+        "AGU",
+        "geophysical",
+        "earth science",
+        "geoscience"
+      ],
+      "vendor": "Madgex",
+      "vendorClass": "madgex",
+      "board": {
+        "organic": 42,
+        "backfill": 0,
+        "total": 42,
+        "note": "34 employers, 4 pages"
+      },
+      "pricing": {
+        "avg": 400,
+        "source": "estimated"
+      },
+      "tam": {
+        "indeedJobs": 201,
+        "indeedEmployers": 143,
+        "boardEmployers": 25,
+        "missingEmployers": 118,
+        "missingJobs": 159,
+        "gapRevenue": 63600,
+        "capture50": 31800,
+        "topMissing": [
+          {
+            "name": "Terracon Consultants, Inc.",
+            "jobs": 9
+          },
+          {
+            "name": "WSP",
+            "jobs": 5
+          },
+          {
+            "name": "Verdantas",
+            "jobs": 5
+          },
+          {
+            "name": "Kinross Gold Corporation",
+            "jobs": 4
+          },
+          {
+            "name": "Barrick Gold Corporation",
+            "jobs": 4
+          },
+          {
+            "name": "AECOM",
+            "jobs": 4
+          },
+          {
+            "name": "West Virginia University",
+            "jobs": 3
+          },
+          {
+            "name": "Universal Engineering Sciences",
+            "jobs": 3
+          },
+          {
+            "name": "Schlumberger",
+            "jobs": 3
+          },
+          {
+            "name": "Rangefront Mining Services",
+            "jobs": 3
+          }
+        ]
+      },
+      "dataQuality": "full",
+      "owner": "Brandon Schmidt"
+    },
+    {
       "name": "American Health Lawyers Association",
       "abbrev": "AHLA",
       "aliases": [
@@ -1094,6 +1241,81 @@
           {
             "name": "Dartmouth Hitchcock Medical Center",
             "jobs": 2
+          }
+        ]
+      },
+      "dataQuality": "full",
+      "owner": "Brandon Schmidt"
+    },
+    {
+      "name": "American Institute of Architects",
+      "abbrev": "AIA",
+      "aliases": [
+        "AIA",
+        "architects",
+        "architecture"
+      ],
+      "vendor": "Unknown",
+      "vendorClass": "custom",
+      "board": {
+        "organic": 102,
+        "backfill": 0,
+        "total": 102
+      },
+      "pricing": {
+        "avg": 350,
+        "member": 305,
+        "nonmember": 480,
+        "source": "careercenter.aia.org"
+      },
+      "tam": {
+        "indeedJobs": 683,
+        "indeedEmployers": 522,
+        "boardEmployers": 55,
+        "missingEmployers": 467,
+        "missingJobs": 620,
+        "gapRevenue": 217000,
+        "capture50": 108500,
+        "topMissing": [
+          {
+            "name": "HDR",
+            "jobs": 12
+          },
+          {
+            "name": "Dewberry",
+            "jobs": 11
+          },
+          {
+            "name": "Infosys",
+            "jobs": 10
+          },
+          {
+            "name": "Gensler",
+            "jobs": 10
+          },
+          {
+            "name": "Stantec",
+            "jobs": 8
+          },
+          {
+            "name": "Omada Rail Systems",
+            "jobs": 7
+          },
+          {
+            "name": "10design",
+            "jobs": 6
+          },
+          {
+            "name": "Colliers Engineering & Design",
+            "jobs": 4
+          },
+          {
+            "name": "WSP",
+            "jobs": 4
+          },
+          {
+            "name": "Parsons",
+            "jobs": 4
           }
         ]
       },
@@ -1392,6 +1614,81 @@
       },
       "dataQuality": "full",
       "owner": "Brandon Schmidt"
+    },
+    {
+      "name": "American Optometric Association",
+      "abbrev": "AOA",
+      "aliases": [
+        "AOA",
+        "optometric",
+        "optometry",
+        "eye care"
+      ],
+      "vendor": "Madgex",
+      "vendorClass": "madgex",
+      "board": {
+        "organic": 129,
+        "backfill": 0,
+        "total": 129,
+        "note": "108 employers, 11 pages"
+      },
+      "pricing": {
+        "avg": 400,
+        "source": "estimated"
+      },
+      "tam": {
+        "indeedJobs": 213,
+        "indeedEmployers": 160,
+        "boardEmployers": 77,
+        "missingEmployers": 83,
+        "missingJobs": 84,
+        "gapRevenue": 33600,
+        "capture50": 16800,
+        "topMissing": [
+          {
+            "name": "Warby Parker",
+            "jobs": 11
+          },
+          {
+            "name": "LensCrafters",
+            "jobs": 10
+          },
+          {
+            "name": "VSP Global",
+            "jobs": 5
+          },
+          {
+            "name": "Target Optical",
+            "jobs": 5
+          },
+          {
+            "name": "Vision Source",
+            "jobs": 4
+          },
+          {
+            "name": "VSP Ventures Optometric Solutions LLC",
+            "jobs": 4
+          },
+          {
+            "name": "Katzen Eye Group",
+            "jobs": 3
+          },
+          {
+            "name": "University of North Carolina at Pembroke",
+            "jobs": 3
+          },
+          {
+            "name": "University of Houston",
+            "jobs": 3
+          },
+          {
+            "name": "National Vision",
+            "jobs": 2
+          }
+        ]
+      },
+      "dataQuality": "full",
+      "owner": "Sharon Porter"
     },
     {
       "name": "American Pharmacists Association",
@@ -3308,121 +3605,6 @@
       },
       "dataQuality": "full",
       "owner": "Brandon Schmidt"
-    },
-    {
-      "name": "American College of Veterinary Internal Medicine",
-      "abbrev": "ACVIM",
-      "aliases": [
-        "ACVIM",
-        "veterinary internal medicine"
-      ],
-      "vendor": "YM Careers / Community Brands",
-      "vendorClass": "ym",
-      "board": {
-        "organic": 546,
-        "backfill": 0,
-        "total": 546
-      },
-      "pricing": {
-        "avg": 400,
-        "source": "jobs.acvim.org"
-      },
-      "tam": {
-        "indeedJobs": 0,
-        "indeedEmployers": 0,
-        "boardEmployers": 0,
-        "missingEmployers": 0,
-        "missingJobs": 0,
-        "gapRevenue": 0,
-        "capture50": 0,
-        "topMissing": []
-      },
-      "dataQuality": "board",
-      "owner": "Brandon Schmidt"
-    },
-    {
-      "name": "American Geophysical Union",
-      "abbrev": "AGU",
-      "aliases": [
-        "AGU",
-        "geophysical",
-        "earth science",
-        "geoscience"
-      ],
-      "vendor": "Madgex",
-      "vendorClass": "madgex",
-      "board": {
-        "organic": 42,
-        "backfill": 0,
-        "total": 42,
-        "note": "34 employers, 4 pages"
-      },
-      "pricing": {
-        "avg": 400,
-        "source": "estimated"
-      },
-      "tam": null,
-      "dataQuality": "board",
-      "owner": "Brandon Schmidt"
-    },
-    {
-      "name": "American Institute of Architects",
-      "abbrev": "AIA",
-      "aliases": [
-        "AIA",
-        "architects",
-        "architecture"
-      ],
-      "vendor": "Unknown",
-      "vendorClass": "custom",
-      "board": {
-        "organic": 102,
-        "backfill": 0,
-        "total": 102
-      },
-      "pricing": {
-        "avg": 350,
-        "member": 305,
-        "nonmember": 480,
-        "source": "careercenter.aia.org"
-      },
-      "tam": {
-        "indeedJobs": 0,
-        "indeedEmployers": 0,
-        "boardEmployers": 0,
-        "missingEmployers": 0,
-        "missingJobs": 0,
-        "gapRevenue": 0,
-        "capture50": 0,
-        "topMissing": []
-      },
-      "dataQuality": "board",
-      "owner": "Brandon Schmidt"
-    },
-    {
-      "name": "American Optometric Association",
-      "abbrev": "AOA",
-      "aliases": [
-        "AOA",
-        "optometric",
-        "optometry",
-        "eye care"
-      ],
-      "vendor": "Madgex",
-      "vendorClass": "madgex",
-      "board": {
-        "organic": 129,
-        "backfill": 0,
-        "total": 129,
-        "note": "108 employers, 11 pages"
-      },
-      "pricing": {
-        "avg": 400,
-        "source": "estimated"
-      },
-      "tam": null,
-      "dataQuality": "board",
-      "owner": "Sharon Porter"
     }
   ]
 }
