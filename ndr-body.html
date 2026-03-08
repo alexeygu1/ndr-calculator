@@ -52,7 +52,8 @@
         </div>
         <div class="stat-box">
           <div class="val" id="statOnBoard">0</div>
-          <div class="lbl">Currently on Your Board</div>
+          <div class="lbl">On Your Board</div>
+          <div id="matchedRow" style="display:none;font-size:11px;color:#059669;margin-top:2px;"><span id="statMatched">0</span> matched to market</div>
         </div>
         <div class="stat-box blue">
           <div class="val" id="statMissing">0</div>
@@ -61,9 +62,10 @@
       </div>
 
       <div class="hero-stat" style="margin-top: 8px;">
-        <div class="hero-label">Revenue these missing employers represent</div>
-        <div class="hero-number" id="heroGapRevenue">$0</div>
-        <div class="hero-sub">per year at current market posting rates</div>
+        <div class="hero-label">Monthly revenue opportunity from missing employers</div>
+        <div class="hero-number" id="heroGapRevenue">$0</div><span id="revenuePeriod" style="font-size:16px;color:#64748b;font-weight:600"></span>
+        <div class="hero-sub">at current market posting rates</div>
+        <div id="matchMethod" style="display:none;font-size:12px;color:#64748b;margin-top:4px;"></div>
       </div>
 
       <div class="bar-wrap">
@@ -148,8 +150,8 @@
       </div>
 
       <div class="hero-stat" style="margin-top: 12px;">
-        <div class="hero-label">Total addressable revenue you're not capturing</div>
-        <div class="hero-number" id="fullGapRev">$0</div>
+        <div class="hero-label">Monthly revenue opportunity you're not capturing</div>
+        <div class="hero-number" id="fullGapRev">$0</div><span id="fullRevenuePeriod" style="font-size:16px;color:#64748b;font-weight:600"></span>
       </div>
 
       <div class="bar-wrap">
@@ -189,9 +191,10 @@
     </div>
 
     <div class="disclaimer">
-      <strong>Methodology:</strong> Employer counts sourced from Indeed job listings in your association's specialty.
-      Revenue estimates use your career center's published posting rates. Capture rates based on Web Scribble's
-      track record across 100+ association career centers using Intent-Based Sales Selling™.
+      <strong>Methodology:</strong> Employer gap calculated by matching employer names between your career center board
+      and Indeed job listings in your specialty (last 30 days). Revenue shown is monthly. Where board employer names
+      aren't available, gap is estimated. Capture rates based on Web Scribble's track record across 100+ association
+      career centers using Intent-Based Sales Selling™.
     </div>
   </div>
 </div>
