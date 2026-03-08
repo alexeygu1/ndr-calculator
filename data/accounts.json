@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-03-07T00:21:50.944487Z",
+  "generatedAt": "2026-03-08T02:47:25.052744Z",
   "totalAccounts": 49,
   "dataQualitySummary": {
-    "full": 40,
-    "board": 5,
-    "vendorOnly": 4
+    "full": 45,
+    "board": 4,
+    "vendorOnly": 0
   },
   "accounts": [
     {
@@ -149,6 +149,76 @@
       "owner": "Brandon Schmidt"
     },
     {
+      "name": "American Academy of Physician Associates",
+      "abbrev": "AAPA",
+      "aliases": [
+        "AAPA",
+        "physician associates",
+        "physician assistants",
+        "PA"
+      ],
+      "vendor": "Unknown",
+      "vendorClass": "custom",
+      "board": null,
+      "pricing": {
+        "avg": 400,
+        "source": "estimated"
+      },
+      "tam": {
+        "indeedJobs": 232,
+        "indeedEmployers": 190,
+        "boardEmployers": 0,
+        "missingEmployers": 190,
+        "missingJobs": 232,
+        "gapRevenue": 92800,
+        "capture50": 46400,
+        "topMissing": [
+          {
+            "name": "Baylor Scott & White Health",
+            "jobs": 5
+          },
+          {
+            "name": "Ennoble Care",
+            "jobs": 5
+          },
+          {
+            "name": "Christus Health",
+            "jobs": 5
+          },
+          {
+            "name": "Altea Healthcare",
+            "jobs": 4
+          },
+          {
+            "name": "Monarch - Company",
+            "jobs": 4
+          },
+          {
+            "name": "Smak Health Ent.",
+            "jobs": 3
+          },
+          {
+            "name": "Northwell Health",
+            "jobs": 3
+          },
+          {
+            "name": "Ascension",
+            "jobs": 3
+          },
+          {
+            "name": "Mount Sinai Health System",
+            "jobs": 3
+          },
+          {
+            "name": "ETS Pediatric",
+            "jobs": 3
+          }
+        ]
+      },
+      "dataQuality": "full",
+      "owner": "Brandon Schmidt"
+    },
+    {
       "name": "American Association of Airport Executives",
       "abbrev": "AAAE",
       "aliases": [
@@ -160,9 +230,9 @@
       "vendor": "Unknown",
       "vendorClass": "custom",
       "board": {
-        "organic": 77,
+        "organic": 74,
         "backfill": 0,
-        "total": 77
+        "total": 74
       },
       "pricing": {
         "avg": 400,
@@ -171,11 +241,11 @@
       "tam": {
         "indeedJobs": 242,
         "indeedEmployers": 169,
-        "boardEmployers": 46,
-        "missingEmployers": 123,
-        "missingJobs": 165,
-        "gapRevenue": 66000,
-        "capture50": 33000,
+        "boardEmployers": 44,
+        "missingEmployers": 125,
+        "missingJobs": 168,
+        "gapRevenue": 67200,
+        "capture50": 33600,
         "topMissing": [
           {
             "name": "Aimbridge Hospitality",
@@ -441,6 +511,81 @@
       "note": "100% backfill \u2014 zero organic revenue. Strong pitch target."
     },
     {
+      "name": "American College of Emergency Physicians",
+      "abbrev": "ACEP",
+      "aliases": [
+        "ACEP",
+        "emergency physicians",
+        "emergency medicine",
+        "ER doctors"
+      ],
+      "vendor": "Madgex",
+      "vendorClass": "madgex",
+      "board": {
+        "organic": 64,
+        "subscription": 24,
+        "total": 88,
+        "note": "1 subscription employer: EMrecruits(24). 45 employers, 3 pages"
+      },
+      "pricing": {
+        "avg": 400,
+        "source": "estimated"
+      },
+      "tam": {
+        "indeedJobs": 197,
+        "indeedEmployers": 106,
+        "boardEmployers": 38,
+        "missingEmployers": 68,
+        "missingJobs": 133,
+        "gapRevenue": 53200,
+        "capture50": 26600,
+        "topMissing": [
+          {
+            "name": "Methodist Hospital",
+            "jobs": 16
+          },
+          {
+            "name": "HCA Florida Osceola Hospital",
+            "jobs": 9
+          },
+          {
+            "name": "Corpus Christi Medical Center",
+            "jobs": 6
+          },
+          {
+            "name": "Banner Health",
+            "jobs": 6
+          },
+          {
+            "name": "St. David's Medical Center",
+            "jobs": 6
+          },
+          {
+            "name": "HCA Florida Trinity Hospital",
+            "jobs": 6
+          },
+          {
+            "name": "St. David's North Austin Medical Center",
+            "jobs": 5
+          },
+          {
+            "name": "Centerpoint Medical Center",
+            "jobs": 5
+          },
+          {
+            "name": "Northwestern Medicine",
+            "jobs": 5
+          },
+          {
+            "name": "One Medical",
+            "jobs": 4
+          }
+        ]
+      },
+      "dataQuality": "full",
+      "owner": "Sharon Porter"
+    },
+    {
       "name": "American College of Obstetricians and Gynecologists",
       "abbrev": "ACOG",
       "aliases": [
@@ -452,7 +597,11 @@
       ],
       "vendor": "healthecareers",
       "vendorClass": "healthecareers",
-      "board": null,
+      "board": {
+        "organic": 2166,
+        "backfill": 0,
+        "total": 2166
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -460,11 +609,11 @@
       "tam": {
         "indeedJobs": 384,
         "indeedEmployers": 285,
-        "boardEmployers": 0,
-        "missingEmployers": 285,
-        "missingJobs": 384,
-        "gapRevenue": 153600,
-        "capture50": 76800,
+        "boardEmployers": 1300,
+        "missingEmployers": 0,
+        "missingJobs": 0,
+        "gapRevenue": 0,
+        "capture50": 0,
         "topMissing": [
           {
             "name": "LifeStance Health",
@@ -512,6 +661,225 @@
       "owner": "Brandon Schmidt"
     },
     {
+      "name": "American College of Physicians",
+      "abbrev": "ACP",
+      "aliases": [
+        "ACP",
+        "physicians",
+        "internal medicine"
+      ],
+      "vendor": "YM Careers / Community Brands",
+      "vendorClass": "ym",
+      "board": {
+        "organic": 299,
+        "backfill": 0,
+        "total": 299
+      },
+      "pricing": {
+        "avg": 400,
+        "source": "estimated"
+      },
+      "tam": {
+        "indeedJobs": 154,
+        "indeedEmployers": 129,
+        "boardEmployers": 179,
+        "missingEmployers": 0,
+        "missingJobs": 0,
+        "gapRevenue": 0,
+        "capture50": 0,
+        "topMissing": [
+          {
+            "name": "Marathon Health",
+            "jobs": 7
+          },
+          {
+            "name": "Baylor College of Medicine",
+            "jobs": 5
+          },
+          {
+            "name": "One Medical",
+            "jobs": 3
+          },
+          {
+            "name": "KC CARE Health Center",
+            "jobs": 2
+          },
+          {
+            "name": "Memorial Health University Medical Center",
+            "jobs": 2
+          },
+          {
+            "name": "77 consultants",
+            "jobs": 2
+          },
+          {
+            "name": "Atlas Search LLC",
+            "jobs": 2
+          },
+          {
+            "name": "Lifespark Group LLC",
+            "jobs": 2
+          },
+          {
+            "name": "University of Cincinnati",
+            "jobs": 2
+          },
+          {
+            "name": "Studio In A School",
+            "jobs": 2
+          }
+        ]
+      },
+      "dataQuality": "full",
+      "owner": "Brandon Schmidt"
+    },
+    {
+      "name": "American College of Radiology",
+      "abbrev": "ACR",
+      "aliases": [
+        "ACR",
+        "radiology",
+        "diagnostic imaging"
+      ],
+      "vendor": "YM Careers / Community Brands",
+      "vendorClass": "ym",
+      "board": {
+        "organic": 0,
+        "backfill": 0,
+        "total": 0
+      },
+      "pricing": {
+        "avg": 400,
+        "source": "estimated"
+      },
+      "tam": {
+        "indeedJobs": 306,
+        "indeedEmployers": 210,
+        "boardEmployers": 0,
+        "missingEmployers": 210,
+        "missingJobs": 306,
+        "gapRevenue": 122400,
+        "capture50": 61200,
+        "topMissing": [
+          {
+            "name": "Soliant",
+            "jobs": 18
+          },
+          {
+            "name": "Christus Health",
+            "jobs": 8
+          },
+          {
+            "name": "Talented Medical Solutions",
+            "jobs": 7
+          },
+          {
+            "name": "Tufts Physician Organization",
+            "jobs": 5
+          },
+          {
+            "name": "SSM Health",
+            "jobs": 5
+          },
+          {
+            "name": "Sentara Health",
+            "jobs": 4
+          },
+          {
+            "name": "Banner Health",
+            "jobs": 4
+          },
+          {
+            "name": "Baylor Scott & White Health",
+            "jobs": 4
+          },
+          {
+            "name": "Purdue University",
+            "jobs": 4
+          },
+          {
+            "name": "US Veterans Health Administration",
+            "jobs": 3
+          }
+        ]
+      },
+      "dataQuality": "full",
+      "owner": "Brandon Schmidt"
+    },
+    {
+      "name": "American College of Rheumatology",
+      "abbrev": "ACR_Rheum",
+      "aliases": [
+        "ACR_Rheum",
+        "rheumatology",
+        "ACR Rheumatology"
+      ],
+      "vendor": "YM Careers / Community Brands",
+      "vendorClass": "ym",
+      "board": {
+        "organic": 0,
+        "backfill": 0,
+        "total": 0
+      },
+      "pricing": {
+        "avg": 400,
+        "source": "estimated"
+      },
+      "tam": {
+        "indeedJobs": 250,
+        "indeedEmployers": 170,
+        "boardEmployers": 0,
+        "missingEmployers": 170,
+        "missingJobs": 250,
+        "gapRevenue": 100000,
+        "capture50": 50000,
+        "topMissing": [
+          {
+            "name": "BI Pharmaceuticals, Inc.",
+            "jobs": 14
+          },
+          {
+            "name": "Baylor Scott & White Health",
+            "jobs": 10
+          },
+          {
+            "name": "Johnson & Johnson",
+            "jobs": 7
+          },
+          {
+            "name": "Baylor College of Medicine",
+            "jobs": 5
+          },
+          {
+            "name": "Hackensack Meridian Health",
+            "jobs": 5
+          },
+          {
+            "name": "Hospital for Special Surgery",
+            "jobs": 5
+          },
+          {
+            "name": "SKIN AND CANCER INSTITUTE",
+            "jobs": 4
+          },
+          {
+            "name": "Ascension",
+            "jobs": 4
+          },
+          {
+            "name": "Houston Methodist Academic Institute",
+            "jobs": 4
+          },
+          {
+            "name": "77 consultants",
+            "jobs": 3
+          }
+        ]
+      },
+      "dataQuality": "full",
+      "owner": "Sharon Porter"
+    },
+    {
       "name": "American Dental Association",
       "abbrev": "ADA",
       "aliases": [
@@ -522,7 +890,12 @@
       ],
       "vendor": "Madgex",
       "vendorClass": "madgex",
-      "board": null,
+      "board": {
+        "organic": 52,
+        "subscription": 1024,
+        "total": 1076,
+        "note": "7 subscription employers: Dr. Robert A Foster Jr.(520), Columbia Healthcare(259), ProSmile(87), Heritage Health(71), Help A Child Smile(37), Amazing Smiles(29), Avis Kelly(21)"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -530,11 +903,11 @@
       "tam": {
         "indeedJobs": 291,
         "indeedEmployers": 241,
-        "boardEmployers": 0,
-        "missingEmployers": 241,
-        "missingJobs": 291,
-        "gapRevenue": 116400,
-        "capture50": 58200,
+        "boardEmployers": 31,
+        "missingEmployers": 210,
+        "missingJobs": 239,
+        "gapRevenue": 95600,
+        "capture50": 47800,
         "topMissing": [
           {
             "name": "Confidential",
@@ -736,7 +1109,12 @@
       ],
       "vendor": "Madgex",
       "vendorClass": "madgex",
-      "board": null,
+      "board": {
+        "organic": 50,
+        "backfill": 0,
+        "total": 50,
+        "note": "38 employers, 5 pages"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -744,11 +1122,11 @@
       "tam": {
         "indeedJobs": 266,
         "indeedEmployers": 174,
-        "boardEmployers": 0,
-        "missingEmployers": 174,
-        "missingJobs": 266,
-        "gapRevenue": 106400,
-        "capture50": 53200,
+        "boardEmployers": 30,
+        "missingEmployers": 144,
+        "missingJobs": 216,
+        "gapRevenue": 86400,
+        "capture50": 43200,
         "topMissing": [
           {
             "name": "Los Alamos National Laboratory",
@@ -804,19 +1182,23 @@
       ],
       "vendor": "YM Careers / Community Brands",
       "vendorClass": "ym",
-      "board": null,
+      "board": {
+        "organic": 56,
+        "backfill": 12,
+        "total": 68
+      },
       "pricing": {
-        "avg": 400,
+        "avg": 350,
         "source": "estimated"
       },
       "tam": {
         "indeedJobs": 149,
         "indeedEmployers": 124,
-        "boardEmployers": 0,
-        "missingEmployers": 124,
-        "missingJobs": 149,
-        "gapRevenue": 59600,
-        "capture50": 29800,
+        "boardEmployers": 34,
+        "missingEmployers": 90,
+        "missingJobs": 93,
+        "gapRevenue": 32550,
+        "capture50": 16275,
         "topMissing": [
           {
             "name": "Amazon.com Services LLC",
@@ -874,7 +1256,12 @@
       ],
       "vendor": "Unknown",
       "vendorClass": "custom",
-      "board": null,
+      "board": {
+        "organic": 22,
+        "backfill": 0,
+        "total": 22,
+        "note": "MathJobs.org - academic institution listings only"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -882,11 +1269,11 @@
       "tam": {
         "indeedJobs": 143,
         "indeedEmployers": 130,
-        "boardEmployers": 0,
-        "missingEmployers": 130,
-        "missingJobs": 143,
-        "gapRevenue": 57200,
-        "capture50": 28600,
+        "boardEmployers": 13,
+        "missingEmployers": 117,
+        "missingJobs": 121,
+        "gapRevenue": 48400,
+        "capture50": 24200,
         "topMissing": [
           {
             "name": "Vanguard College Prep",
@@ -1018,7 +1405,8 @@
       "board": {
         "organic": 0,
         "backfill": 0,
-        "total": 0
+        "total": 0,
+        "note": "Migrated from YM Careers to healthshifts.ai (new platform, minimal listings)"
       },
       "pricing": {
         "avg": 400,
@@ -1163,7 +1551,12 @@
       ],
       "vendor": "unknown",
       "vendorClass": "custom",
-      "board": null,
+      "board": {
+        "organic": 699,
+        "subscription": 826,
+        "total": 1525,
+        "note": "16 subs: LifeStance(293), Headway(64), LocumTenens(60), LocumJobsOnline(53), LocumJobsNetwork(51), Talkiatry(41), FCS(40), AMN(38), Jackson(30), Weatherby(27), Army(24), CompHealth(23), Barton(22), MaineHealth(20), CommonSpirit(20), Mindpath(20)"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -1171,11 +1564,11 @@
       "tam": {
         "indeedJobs": 312,
         "indeedEmployers": 238,
-        "boardEmployers": 0,
-        "missingEmployers": 238,
-        "missingJobs": 312,
-        "gapRevenue": 124800,
-        "capture50": 62400,
+        "boardEmployers": 419,
+        "missingEmployers": 0,
+        "missingJobs": 0,
+        "gapRevenue": 0,
+        "capture50": 0,
         "topMissing": [
           {
             "name": "LifeStance Health",
@@ -1232,7 +1625,12 @@
       ],
       "vendor": "Madgex",
       "vendorClass": "madgex",
-      "board": null,
+      "board": {
+        "organic": 70,
+        "backfill": 0,
+        "total": 70,
+        "note": "65 employers, 4 pages"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -1240,11 +1638,11 @@
       "tam": {
         "indeedJobs": 209,
         "indeedEmployers": 160,
-        "boardEmployers": 0,
-        "missingEmployers": 160,
-        "missingJobs": 209,
-        "gapRevenue": 83600,
-        "capture50": 41800,
+        "boardEmployers": 42,
+        "missingEmployers": 118,
+        "missingJobs": 139,
+        "gapRevenue": 55600,
+        "capture50": 27800,
         "topMissing": [
           {
             "name": "Actalent",
@@ -1301,7 +1699,12 @@
       ],
       "vendor": "Madgex",
       "vendorClass": "madgex",
-      "board": null,
+      "board": {
+        "organic": 16,
+        "backfill": 0,
+        "total": 16,
+        "note": "5 employers (782 registered), 5 pages"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -1309,11 +1712,11 @@
       "tam": {
         "indeedJobs": 170,
         "indeedEmployers": 115,
-        "boardEmployers": 0,
-        "missingEmployers": 115,
-        "missingJobs": 170,
-        "gapRevenue": 68000,
-        "capture50": 34000,
+        "boardEmployers": 10,
+        "missingEmployers": 105,
+        "missingJobs": 154,
+        "gapRevenue": 61600,
+        "capture50": 30800,
         "topMissing": [
           {
             "name": "TriStar Centennial Medical Center",
@@ -1518,9 +1921,10 @@
       "vendor": "YM Careers / Community Brands",
       "vendorClass": "ym",
       "board": {
-        "organic": 0,
-        "backfill": 0,
-        "total": 0
+        "organic": 2260,
+        "subscription": 205,
+        "total": 2465,
+        "note": "5 subs: Vetcor(63), VCA(56), MEDVET(39), Mission Pet Health(26), Suveto(21)"
       },
       "pricing": {
         "avg": 400,
@@ -1529,11 +1933,11 @@
       "tam": {
         "indeedJobs": 163,
         "indeedEmployers": 77,
-        "boardEmployers": 0,
-        "missingEmployers": 77,
-        "missingJobs": 163,
-        "gapRevenue": 65200,
-        "capture50": 32600,
+        "boardEmployers": 1356,
+        "missingEmployers": 0,
+        "missingJobs": 0,
+        "gapRevenue": 0,
+        "capture50": 0,
         "topMissing": [
           {
             "name": "Desort",
@@ -1739,7 +2143,12 @@
       ],
       "vendor": "Custom platform",
       "vendorClass": "custom",
-      "board": null,
+      "board": {
+        "organic": 258,
+        "subscription": 291,
+        "total": 549,
+        "note": "4 subs: UVA Medical School(204), UT Austin Dell(41), RWJ Barnabas(26), Northwell(20)"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -1747,11 +2156,11 @@
       "tam": {
         "indeedJobs": 369,
         "indeedEmployers": 201,
-        "boardEmployers": 0,
-        "missingEmployers": 201,
-        "missingJobs": 369,
-        "gapRevenue": 147600,
-        "capture50": 73800,
+        "boardEmployers": 155,
+        "missingEmployers": 46,
+        "missingJobs": 111,
+        "gapRevenue": 44400,
+        "capture50": 22200,
         "topMissing": [
           {
             "name": "Houston Methodist Hospital",
@@ -2027,7 +2436,12 @@
       ],
       "vendor": "None / WordPress (internal only)",
       "vendorClass": "custom",
-      "board": null,
+      "board": {
+        "organic": 256,
+        "subscription": 0,
+        "total": 256,
+        "note": "All per-posting. Top: Kubicki Draper(19)"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -2035,11 +2449,11 @@
       "tam": {
         "indeedJobs": 122,
         "indeedEmployers": 95,
-        "boardEmployers": 0,
-        "missingEmployers": 95,
-        "missingJobs": 122,
-        "gapRevenue": 48800,
-        "capture50": 24400,
+        "boardEmployers": 154,
+        "missingEmployers": 0,
+        "missingJobs": 0,
+        "gapRevenue": 0,
+        "capture50": 0,
         "topMissing": [
           {
             "name": "Lewis Brisbois",
@@ -2170,7 +2584,11 @@
       ],
       "vendor": "Naylor / Boxwood",
       "vendorClass": "naylor",
-      "board": null,
+      "board": {
+        "organic": 54,
+        "backfill": 0,
+        "total": 54
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -2178,11 +2596,11 @@
       "tam": {
         "indeedJobs": 113,
         "indeedEmployers": 77,
-        "boardEmployers": 0,
-        "missingEmployers": 77,
-        "missingJobs": 113,
-        "gapRevenue": 45200,
-        "capture50": 22600,
+        "boardEmployers": 32,
+        "missingEmployers": 45,
+        "missingJobs": 59,
+        "gapRevenue": 23600,
+        "capture50": 11800,
         "topMissing": [
           {
             "name": "LIVIC Civil",
@@ -2313,7 +2731,12 @@
       ],
       "vendor": "Unknown",
       "vendorClass": "custom",
-      "board": null,
+      "board": {
+        "organic": 31,
+        "backfill": 0,
+        "total": 31,
+        "note": "27 employers, 4 pages"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -2321,11 +2744,11 @@
       "tam": {
         "indeedJobs": 367,
         "indeedEmployers": 307,
-        "boardEmployers": 0,
-        "missingEmployers": 307,
-        "missingJobs": 367,
-        "gapRevenue": 146800,
-        "capture50": 73400,
+        "boardEmployers": 19,
+        "missingEmployers": 288,
+        "missingJobs": 336,
+        "gapRevenue": 134400,
+        "capture50": 67200,
         "topMissing": [
           {
             "name": "Kaiser Permanente",
@@ -2381,7 +2804,12 @@
       ],
       "vendor": "Naylor / Boxwood",
       "vendorClass": "naylor",
-      "board": null,
+      "board": {
+        "organic": 500,
+        "backfill": 12156,
+        "total": 12656,
+        "note": "estimated organic from 228 employers"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -2389,11 +2817,11 @@
       "tam": {
         "indeedJobs": 245,
         "indeedEmployers": 186,
-        "boardEmployers": 0,
-        "missingEmployers": 186,
-        "missingJobs": 245,
-        "gapRevenue": 98000,
-        "capture50": 49000,
+        "boardEmployers": 300,
+        "missingEmployers": 0,
+        "missingJobs": 0,
+        "gapRevenue": 0,
+        "capture50": 0,
         "topMissing": [
           {
             "name": "LifeStance Health",
@@ -2450,7 +2878,12 @@
       ],
       "vendor": "Unknown",
       "vendorClass": "custom",
-      "board": null,
+      "board": {
+        "organic": 3,
+        "backfill": 0,
+        "total": 3,
+        "note": "117 employers registered, only 3 with active jobs (browser-confirmed)"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -2458,11 +2891,11 @@
       "tam": {
         "indeedJobs": 277,
         "indeedEmployers": 137,
-        "boardEmployers": 0,
-        "missingEmployers": 137,
-        "missingJobs": 277,
-        "gapRevenue": 110800,
-        "capture50": 55400,
+        "boardEmployers": 2,
+        "missingEmployers": 135,
+        "missingJobs": 274,
+        "gapRevenue": 109600,
+        "capture50": 54800,
         "topMissing": [
           {
             "name": "TriStar Centennial Medical Center",
@@ -2665,7 +3098,11 @@
       ],
       "vendor": "healthecareers",
       "vendorClass": "healthecareers",
-      "board": null,
+      "board": {
+        "organic": 266,
+        "backfill": 0,
+        "total": 266
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -2673,11 +3110,11 @@
       "tam": {
         "indeedJobs": 215,
         "indeedEmployers": 185,
-        "boardEmployers": 0,
-        "missingEmployers": 185,
-        "missingJobs": 215,
-        "gapRevenue": 86000,
-        "capture50": 43000,
+        "boardEmployers": 160,
+        "missingEmployers": 25,
+        "missingJobs": 0,
+        "gapRevenue": 0,
+        "capture50": 0,
         "topMissing": [
           {
             "name": "Amgen",
@@ -2735,7 +3172,12 @@
       ],
       "vendor": "Unknown",
       "vendorClass": "custom",
-      "board": null,
+      "board": {
+        "organic": 402,
+        "subscription": 834,
+        "total": 1236,
+        "note": "6 subs: BluePearl(420), Thrive(166), PetVet(123), VCA(56), MedVet(39), Fetch(30)"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
@@ -2743,11 +3185,11 @@
       "tam": {
         "indeedJobs": 283,
         "indeedEmployers": 162,
-        "boardEmployers": 0,
-        "missingEmployers": 162,
-        "missingJobs": 283,
-        "gapRevenue": 113200,
-        "capture50": 56600,
+        "boardEmployers": 241,
+        "missingEmployers": 0,
+        "missingJobs": 0,
+        "gapRevenue": 0,
+        "capture50": 0,
         "topMissing": [
           {
             "name": "Desort",
@@ -2868,73 +3310,6 @@
       "owner": "Brandon Schmidt"
     },
     {
-      "name": "American College of Physicians",
-      "abbrev": "ACP",
-      "aliases": [
-        "ACP",
-        "physicians",
-        "internal medicine"
-      ],
-      "vendor": "YM Careers / Community Brands",
-      "vendorClass": "ym",
-      "board": {
-        "organic": 299,
-        "backfill": 0,
-        "total": 299
-      },
-      "pricing": {
-        "avg": 400,
-        "source": "estimated"
-      },
-      "tam": null,
-      "dataQuality": "board",
-      "owner": "Brandon Schmidt"
-    },
-    {
-      "name": "American College of Radiology",
-      "abbrev": "ACR",
-      "aliases": [
-        "ACR",
-        "radiology"
-      ],
-      "vendor": "YM Careers / Community Brands",
-      "vendorClass": "ym",
-      "board": {
-        "organic": 0,
-        "backfill": 0,
-        "total": 0
-      },
-      "pricing": {
-        "avg": 400,
-        "source": "estimated"
-      },
-      "tam": null,
-      "dataQuality": "board",
-      "owner": "Brandon Schmidt"
-    },
-    {
-      "name": "American College of Rheumatology",
-      "abbrev": "ACR",
-      "aliases": [
-        "ACR",
-        "radiology"
-      ],
-      "vendor": "YM Careers / Community Brands",
-      "vendorClass": "ym",
-      "board": {
-        "organic": 0,
-        "backfill": 0,
-        "total": 0
-      },
-      "pricing": {
-        "avg": 400,
-        "source": "estimated"
-      },
-      "tam": null,
-      "dataQuality": "board",
-      "owner": "Sharon Porter"
-    },
-    {
       "name": "American College of Veterinary Internal Medicine",
       "abbrev": "ACVIM",
       "aliases": [
@@ -2966,6 +3341,31 @@
       "owner": "Brandon Schmidt"
     },
     {
+      "name": "American Geophysical Union",
+      "abbrev": "AGU",
+      "aliases": [
+        "AGU",
+        "geophysical",
+        "earth science",
+        "geoscience"
+      ],
+      "vendor": "Madgex",
+      "vendorClass": "madgex",
+      "board": {
+        "organic": 42,
+        "backfill": 0,
+        "total": 42,
+        "note": "34 employers, 4 pages"
+      },
+      "pricing": {
+        "avg": 400,
+        "source": "estimated"
+      },
+      "tam": null,
+      "dataQuality": "board",
+      "owner": "Brandon Schmidt"
+    },
+    {
       "name": "American Institute of Architects",
       "abbrev": "AIA",
       "aliases": [
@@ -2976,9 +3376,9 @@
       "vendor": "Unknown",
       "vendorClass": "custom",
       "board": {
-        "organic": 109,
+        "organic": 102,
         "backfill": 0,
-        "total": 109
+        "total": 102
       },
       "pricing": {
         "avg": 350,
@@ -3000,66 +3400,6 @@
       "owner": "Brandon Schmidt"
     },
     {
-      "name": "American Academy of Physician Associates",
-      "abbrev": "AAPA",
-      "aliases": [
-        "AAPA",
-        "physician associates",
-        "physician assistants",
-        "PA"
-      ],
-      "vendor": "Unknown",
-      "vendorClass": "custom",
-      "board": null,
-      "pricing": {
-        "avg": 400,
-        "source": "estimated"
-      },
-      "tam": null,
-      "dataQuality": "vendor-only",
-      "owner": "Brandon Schmidt"
-    },
-    {
-      "name": "American College of Emergency Physicians",
-      "abbrev": "ACEP",
-      "aliases": [
-        "ACEP",
-        "emergency physicians",
-        "emergency medicine",
-        "ER doctors"
-      ],
-      "vendor": "Madgex",
-      "vendorClass": "madgex",
-      "board": null,
-      "pricing": {
-        "avg": 400,
-        "source": "estimated"
-      },
-      "tam": null,
-      "dataQuality": "vendor-only",
-      "owner": "Sharon Porter"
-    },
-    {
-      "name": "American Geophysical Union",
-      "abbrev": "AGU",
-      "aliases": [
-        "AGU",
-        "geophysical",
-        "earth science",
-        "geoscience"
-      ],
-      "vendor": "Madgex",
-      "vendorClass": "madgex",
-      "board": null,
-      "pricing": {
-        "avg": 400,
-        "source": "estimated"
-      },
-      "tam": null,
-      "dataQuality": "vendor-only",
-      "owner": "Brandon Schmidt"
-    },
-    {
       "name": "American Optometric Association",
       "abbrev": "AOA",
       "aliases": [
@@ -3070,13 +3410,18 @@
       ],
       "vendor": "Madgex",
       "vendorClass": "madgex",
-      "board": null,
+      "board": {
+        "organic": 129,
+        "backfill": 0,
+        "total": 129,
+        "note": "108 employers, 11 pages"
+      },
       "pricing": {
         "avg": 400,
         "source": "estimated"
       },
       "tam": null,
-      "dataQuality": "vendor-only",
+      "dataQuality": "board",
       "owner": "Sharon Porter"
     }
   ]
